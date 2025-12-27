@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Our Services | Ice Cream Delight</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <!-- Left Logo -->
+        <div class="logo">
+            <i class="fa-solid fa-ice-cream"></i> IceCreamDelight
+        </div>
+
+        <!-- Toggle Button -->
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <!-- Center Links -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Right Buttons -->
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn login">Login</a>
+            <a href="register.html" class="btn register">Register</a>
+        </div>
+    </nav>
+
+    <section class="services-page">
+        <h1>Our Services </h1>
+
+        <div class="service-card">
+            <h2>😋 Chill & Scoop </h2>
+            <p>
+                Enjoy your favorite ice creams at our parlour with comfortable seating
+                and a pleasant atmosphere.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h2>🥡 Take Away</h2>
+            <p>
+                Short on time? Grab your favorite ice creams packed fresh and enjoy them
+                wherever you like.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h2>🎉 Party Orders</h2>
+            <p>
+                Make your celebrations sweeter! We accept bulk and party orders for
+                birthdays and special events.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h2>🚚 Home Delivery</h2>
+            <p>
+                Get your favorite ice creams delivered to your doorstep (future scope).
+            </p>
+        </div>
+    </section>
+
+    <footer class="site-footer" id="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>🍦 Ice Cream Delight</h2>
+                <p>
+                    Spreading happiness with fresh, creamy, and delicious ice creams.
+                    Made with love for every sweet moment.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+
+                <button class="back-top" onclick="scrollToTop(event)">
+                    ⬆ Back to Top
+                </button>
+            </div>
+
+            <div class="footer-links">
+                <h2>Quick links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h2>Legal</h2>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Customer Care</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </footer>
+    <div class="footer-bottom">
+        © 2025 Ice Cream Delight. All Rights Reserved.
+    </div>
+    <script>
+        function scrollToTop(e) {
+            e.preventDefault();   // prevents any default action
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"    // smooth scrolling effect
+            });
+        }
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+        const navButtons = document.getElementById("navButtons");
+
+        menuToggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+            navButtons.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>

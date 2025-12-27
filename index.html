@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ice Cream Delight</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <!-- Left Logo -->
+        <div class="logo">
+            <i class="fa-solid fa-ice-cream"></i> IceCreamDelight
+        </div>
+
+        <!-- Toggle Button -->
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <!-- Center Links -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Right Buttons -->
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn login">Login</a>
+            <a href="register.html" class="btn register">Register</a>
+        </div>
+
+    </nav>
+    <section class="hero">
+        <b>
+            <h1>Welcome to Ice Cream Delight</h1>
+        </b>
+        <p id="offer">Fresh & Delicious Ice Creams</p>
+        <button onclick="showOffer()">Today’s Offer</button>
+    </section>
+
+    <section class="home-page">
+        <div class="home-card">
+            <h2>🍦 Vanilla</h2>
+            <img src="img/vanila.jpg">
+            <p>
+                Enjoy your favorite ice creams at our parlour with comfortable seating
+                and a pleasant atmosphere.
+            </p>
+            <a href="order.html" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="home-card">
+            <h2>🍦 Chocolate</h2>
+            <img src="img/chocolate.jpg">
+            <p>
+                Short on time? Grab your favorite ice creams packed fresh and enjoy them
+                wherever you like.
+            </p>
+            <a href="order.html" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="home-card">
+            <h2>🍦 Butter scotch</h2>
+            <img src="img/butterscotch.jpg">
+            <p>
+                Make your celebrations sweeter! We accept bulk and party orders for
+                birthdays and special events.
+            </p>
+            <a href="order.html" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="home-card">
+            <h2>🍦 Strawberry</h2>
+            <img src="img/strawberry.jpg">
+            <p>
+                Get your favorite ice creams delivered to your doorstep (future scope).
+            </p>
+            <a href="order.html" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="home-card">
+            <h2>🍦 Mango</h2>
+            <img src="img/mango.jpg">
+            <p>
+                Bursting with the tropical sweetness of ripe mangoes – a summer favorite in every scoop!
+            </p>
+            <a href="order.html" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="home-card">
+            <h2>🍦 Pistachio</h2>
+            <img src="img/pistachio.jpg">
+            <p>
+                Rich, nutty, and creamy – the classic pistachio flavor you’ll fall in love with..
+            </p>
+            <a href="order.html" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="home-card">
+            <h2>🍦 Black Currant</h2>
+            <img src="img/blackcurrant.jpg">
+            <p>
+                A tangy and fruity delight – black currant ice cream for a bold taste adventure.
+            </p>
+            <a href="order.html" class="order-btn">Order Now</a>
+        </div>
+
+        <div class="home-card">
+            <h2>🍦 Coffee</h2>
+            <img src="img/coffee.jpg">
+            <p>
+                Awaken your senses with smooth, aromatic coffee – perfect for a pick-me-up treat.
+            </p>
+            <a href="order.html" class="order-btn">Order Now</a>
+        </div>
+
+
+    </section>
+    <footer class="site-footer" id="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>🍦 Ice Cream Delight</h2>
+                <p>
+                    Spreading happiness with fresh, creamy, and delicious ice creams.
+                    Made with love for every sweet moment.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+
+                <button class="back-top" onclick="scrollToTop(event)">
+                    ⬆ Back to Top
+                </button>
+            </div>
+
+            <div class="footer-links">
+                <h2>Quick links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h2>Legal</h2>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Customer Care</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </footer>
+    <div class="footer-bottom">
+        © 2025 Ice Cream Delight. All Rights Reserved.
+    </div>
+
+    <script>
+        function showOffer() {
+            document.getElementById("offer").innerHTML =
+                "🎉 Buy 1 Get 1 Free Today!";
+        }
+        function scrollToTop(e) {
+            e.preventDefault();   // prevents any default action
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"    // smooth scrolling effect
+            });
+        }
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+        const navButtons = document.getElementById("navButtons");
+
+        menuToggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+            navButtons.classList.toggle("active");
+        });
+
+
+
+
+    </script>
+</body>
+
+</html>

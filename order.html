@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Ice Cream | Ice Cream Delight</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="order-container">
+    <h1>🍨 Order Your Ice Cream</h1>
+    <p>Fill the details below to place your order</p>
+
+    <form class="order-form" onsubmit="placeOrder(event)">
+        
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Ice Cream Flavor</label>
+        <select required>
+            <option value="">Select Flavor</option>
+            <option>Vanilla</option>
+            <option>Chocolate</option>
+            <option>Butterscotch</option>
+            <option>Strawberry</option>
+        </select>
+
+        <label>Quantity</label>
+        <input type="number" min="1" value="1" required>
+
+        <label>Delivery Type</label>
+        <select required>
+            <option value="">Select Option</option>
+            <option>Scoop & Smile (In-House)</option>
+            <option>Take Away</option>
+        </select>
+
+        <button type="submit">Place Order</button>
+
+        <a href="index.html" class="back-btn">← Back to Home</a>
+    </form>
+</div>
+
+<script>
+function placeOrder(e) {
+    e.preventDefault();
+    alert("🍦 Your order has been placed successfully!");
+}
+</script>
+
+</body>
+</html>

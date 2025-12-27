@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Us | Ice Cream Delight</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <!-- Left Logo -->
+        <div class="logo">
+            <i class="fa-solid fa-ice-cream"></i> IceCreamDelight
+        </div>
+
+        <!-- Toggle Button -->
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <!-- Center Links -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Right Buttons -->
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn login">Login</a>
+            <a href="register.html" class="btn register">Register</a>
+        </div>
+    </nav>
+    <section class="testimonial">
+        <h2>Testimonial 💬</h2>
+        <div class="testimonial-cards">
+            <div class="testimonial-card">
+                <img src="img/rohit.jpg" alt="Customer 1">
+                <h3>Rohit Sharma</h3>
+                <p>"The ice creams here are amazing! I love the Vanilla and Chocolate flavors."</p>
+            </div>
+
+            <div class="testimonial-card">
+                <img src="img/priyaaa.jpg" alt="Customer 2">
+                <h3>Priya Deshmukh</h3>
+                <p>"Friendly staff and cozy ambiance. Perfect place to enjoy a sweet treat."</p>
+            </div>
+
+            <div class="testimonial-card">
+                <img src="img/amitt.jpg" alt="Customer 3">
+                <h3>Amit Patil</h3>
+                <p>"I ordered for a party and everyone loved the ice creams. Highly recommend!"</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+
+        <div class="about-card">
+            <h2>🍦 Welcome to Ice Cream Delight</h2>
+            <p>
+                At Ice Cream Delight, we believe ice cream is more than a dessert —
+                it’s a moment of happiness. We create fresh, delicious, and
+                high-quality ice creams that bring smiles with every scoop.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h2>🌟 Our Mission</h2>
+            <p>
+                Our mission is to deliver premium ice cream experiences by
+                combining quality, taste, and hygiene. We aim to be the
+                favourite ice cream parlour for families and friends.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h2>🧼 Our Commitment</h2>
+            <p>
+                We are committed to maintaining the highest standards of hygiene
+                and quality. Every ice cream is made using fresh ingredients and
+                modern techniques to ensure perfect taste and texture.
+            </p>
+        </div>
+
+    </section>
+
+
+    <footer class="site-footer" id="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>🍦 Ice Cream Delight</h2>
+                <p>
+                    Spreading happiness with fresh, creamy, and delicious ice creams.
+                    Made with love for every sweet moment.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+
+                <button class="back-top" onclick="scrollToTop(event)">
+                    ⬆ Back to Top
+                </button>
+            </div>
+
+            <div class="footer-links">
+                <h2>Quick links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h2>Legal</h2>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Customer Care</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </footer>
+    <div class="footer-bottom">
+        © 2025 Ice Cream Delight. All Rights Reserved.
+    </div>
+    <script>
+        function scrollToTop(e) {
+            e.preventDefault();   // prevents any default action
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"    // smooth scrolling effect
+            });
+        }
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+        const navButtons = document.getElementById("navButtons");
+
+        menuToggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+            navButtons.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>
